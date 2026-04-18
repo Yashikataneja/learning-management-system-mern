@@ -1,0 +1,45 @@
+.add-material-container {
+    max-width: 600px;
+    margin: 3rem auto;
+    padding: 2rem;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    background-color: #f9f9f9;
+  }
+  
+  .add-material-container h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+  }
+  
+  .add-material-form label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+  }
+  
+  .add-material-form input[type="text"],
+  .add-material-form input[type="file"],
+  .add-material-form textarea {
+    width: 100%;
+    padding: 0.75rem;
+    margin-bottom: 1.25rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+  }
+  
+  .add-material-form button {
+    width: 100%;
+    padding: 0.75rem;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+  }
+  
+  .add-material-form button:hover {
+    background-color: #0056b3;
+  }
+  

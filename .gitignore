@@ -1,0 +1,12 @@
+# Ignore all node_modules
+node_modules/
+
+# If you have separate folders
+backend/node_modules/
+frontend/node_modules/
+
+# Optional: ignore other common stuff
+.env
+dist/
+build/
+*.log
