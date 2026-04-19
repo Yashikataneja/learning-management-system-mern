@@ -39,8 +39,8 @@ const CourseDescription = ({ user }) => {
     );
 
     const options = {
-      key: "rzp_test_yOMeMyaj2wlvTt", // Enter the Key ID generated from the Dashboard
-      amount: order.id, // Amount is in currency subunits. Default currency is INR. Hence, 50000 refers to 50000 paise
+      key: import.meta.env.VITE_RAZORPAY_KEY,
+      amount: order.amount,
       currency: "INR",
       name: "E learning", //your business name
       description: "Learn with us",

@@ -1,9 +1,12 @@
 footer {
-  background-color: #8a5baf;
+  background-color: #c2410c;
   color: white;
   padding: 20px 0;
   text-align: center;
+  position: sticky;
   bottom: 0;
+  z-index: 50;
+  width: 100%;
 
   .footer-content {
     max-width: 1200px;
